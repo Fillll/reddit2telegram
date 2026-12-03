@@ -4,6 +4,12 @@ All notable changes are recorded here, newest release first. Versions follow
 [Semantic Versioning](https://semver.org/). Dates use America/Los_Angeles.
 The history before this initial versioned snapshot remains in Git.
 
+## [1.17.0] - 2026-12-02
+
+### Added
+
+- Add r/ihatethissmug alongside r/hatethissmug as a database-backed source for @r_hatethissmug, using its existing hourly schedule at minute 16 UTC.
+
 ## [1.16.1] - 2026-11-25
 
 ### Fixed
