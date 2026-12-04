@@ -806,6 +806,9 @@ MASK	submodule_name
 37 * * * *	r_islam
 37 * * * *	imaginarypics
 37 * * * *	indiancelebs
+37 * * * *	r_netsec_feed
+37 * * * *	r_cybersecurity
+37 * * * *	r_sysadmin_feed
 38 * * * *	r_suggest	# 8.
 38 * * * *	alltwitter
 38 * * * *	r_vinesauce
