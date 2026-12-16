@@ -4,6 +4,12 @@ All notable changes are recorded here, newest release first. Versions follow
 [Semantic Versioning](https://semver.org/). Dates use America/Los_Angeles.
 The history before this initial versioned snapshot remains in Git.
 
+## [1.18.0] - 2026-12-15
+
+### Added
+
+- Activate r/suppressed_news delivery to @r_suppressed_news hourly at minute 00 UTC.
+
 ## [1.17.0] - 2026-12-02
 
 ### Added
