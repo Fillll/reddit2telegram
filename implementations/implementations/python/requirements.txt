@@ -2,7 +2,7 @@ pyyaml
 praw
 python-telegram-bot==21.11.1
 yandex.translate
-pymongo==3.12
+pymongo==4.18.3
 requests>=2.32.5
 sentry-sdk
 croniter
